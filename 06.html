@@ -7,4 +7,22 @@ Em seguida, utilizando for...of, conte quantos nomes na lista possuem menos de 5
 Apresente para o usuário qual o número total de nomes curtos encontrados.
     */
 
+    let nomes =  ["Ana", "Carlos", "Beatriz", "Ivo", "Fernanda", "Eder"];
+
+    const novoNome = prompt(`Insira um novo nome`)
+    nomes.push(novoNome)
+
+    let nomesCurtos = [];
+
+    for (let nome of nomes) {
+        let quantidade = nome.length 
+
+        if (quantidade < 5) {
+            nomesCurtos.push(nome)
+        }
+    }
+
+    let total = nomesCurtos.length
+
+    document.write(`A quantidade de nomes curtos encontrados foi ${total}`);
 </script>

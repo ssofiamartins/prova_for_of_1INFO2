@@ -6,4 +6,20 @@ Peça para o usuário adicionar uma nova nota. Depois, usando for...of, conte qu
 Exiba o número total de alunos aprovados.
     */
 
+    let alunos =  [8.5, 3.7, 6.9, 7.0, 5.2];
+
+    const novaNota = prompt(`Informe uma nova nota para ser adicionada`);
+    alunos.push(novaNota);
+
+    let aprovados = [];
+
+    for (let nota of alunos) {
+        if (nota >= 6.0) {
+            aprovados.push(nota)
+        }
+    }
+    
+        let total = aprovados.length
+
+    document.write(`O número total de alunos aprovados é ${total}`);
 </script>

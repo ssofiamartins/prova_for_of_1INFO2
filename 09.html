@@ -8,4 +8,18 @@ const itensDisponiveis = ['maçã', 'pão', 'leite', 'manteiga', 'café'];
 Apresente para o usuário quais itens ele conseguirá comprar no mercado.
     */
 
+    let listaDeCompras = ['pão', 'queijo', 'leite', 'suco'];
+    const itensDisponiveis = ['maçã', 'pão', 'leite', 'manteiga', 'café'];
+
+    let disponiveis = []
+
+    for (let item of listaDeCompras) {
+        let procura = itensDisponiveis.includes(item)
+
+        if (procura) {
+            disponiveis.push(item)
+        }
+    }
+
+    document.write(`Dos itens da sua lista de compras, os disponíveis são: ${disponiveis}`)
 </script>

@@ -7,4 +7,16 @@ Usando for...of, calcule o custo total de todas as contas já com o juro aplicad
 Apresente para o usuário qual será o valor final da compra.
     */
 
+    let contas = [50.00, 15.50, 120.00, 80];
+
+    const juro = Number(prompt(`Informe o valor de juro a ser aplicado`));
+
+    let soma = 0;
+
+    for (let num of contas) {
+        let reajuste = num + (num * juro / 100);
+        soma = soma + reajuste;
+    }
+
+    document.write(`O valor final da conta com o reajuste será de R$${soma}`);
 </script>

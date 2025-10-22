@@ -7,4 +7,14 @@ Peça para o usuário inserir o seu próprio nome.
 Valide se o nome inserido pelo usuário consta na lista, retornando para o usuário se ele está cadastrado ou não.
     */
 
+    let usuariosCadastrados = ['admin', 'julia', 'pedro', 'lucas'];
+
+    const nomeUsuario = prompt(`Insira seu próprio nome`);
+    
+         if (usuariosCadastrados.includes(nomeUsuario)) {
+            document.write(`Você está cadastrado!`)
+        }
+        else {
+            document.write(`Você não está cadastrado!`)
+        }
 </script>
